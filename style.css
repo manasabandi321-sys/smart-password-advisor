@@ -1,0 +1,174 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        -45deg,
+        #0f172a,
+        #1e1b4b,
+        #312e81,
+        #7c3aed
+    );
+
+    background-size:400% 400%;
+    animation:bgMove 12s ease infinite;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    width:580px;
+    padding:45px;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(25px);
+    -webkit-backdrop-filter:blur(25px);
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    border-radius:32px;
+
+    text-align:center;
+
+    box-shadow:0 25px 60px rgba(0,0,0,0.5);
+
+    animation:float 5s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
+
+h1{
+    font-size:42px;
+    font-weight:800;
+
+    background:linear-gradient(
+        90deg,
+        #ffffff,
+        #f9a8d4,
+        #c084fc
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    margin-bottom:10px;
+}
+
+.subtitle{
+    color:#cbd5e1;
+    margin-bottom:25px;
+    font-size:15px;
+    letter-spacing:1px;
+}
+
+input{
+    width:100%;
+    padding:18px;
+
+    border:none;
+    outline:none;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,0.12);
+
+    color:white;
+
+    font-size:17px;
+}
+
+input::placeholder{
+    color:#cbd5e1;
+}
+
+button{
+    width:100%;
+
+    margin-top:18px;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:linear-gradient(
+        135deg,
+        #ec4899,
+        #8b5cf6
+    );
+
+    color:white;
+
+    font-size:17px;
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 15px 35px rgba(236,72,153,0.4);
+}
+
+#result{
+    margin-top:20px;
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+}
+
+#suggestion{
+    margin-top:20px;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,0.08);
+
+    border-left:5px solid #ec4899;
+
+    color:white;
+
+    font-size:18px;
+}
+
+#saveBtn{
+    margin-top:15px;
+}
+
+#savedPasswords{
+    margin-top:25px;
+    text-align:left;
+    color:white;
+}
+
+.saved-item{
+    background:rgba(255,255,255,0.08);
+    padding:12px;
+    margin-top:10px;
+    border-radius:12px;
+}
